@@ -1,0 +1,2969 @@
+{
+  "version": "2.8",
+  "children": [
+    {
+      "type": "frame",
+      "id": "bi8Au",
+      "x": 0,
+      "y": 0,
+      "name": "Frame",
+      "clip": true,
+      "width": 800,
+      "height": 600,
+      "fill": "#FFFFFF",
+      "layout": "none"
+    },
+    {
+      "type": "frame",
+      "id": "SyER7",
+      "x": 0,
+      "y": 0,
+      "name": "ATELIER PLP",
+      "clip": true,
+      "width": 1440,
+      "fill": "#FAFAF8",
+      "layout": "vertical",
+      "children": [
+        {
+          "type": "frame",
+          "id": "FWHrs",
+          "name": "Announcement Bar",
+          "width": "fill_container",
+          "height": 40,
+          "fill": "#1A1A1A",
+          "padding": [
+            0,
+            56
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "2xWfX",
+              "name": "annoText",
+              "fill": "#FFFFFF",
+              "content": "FREE SHIPPING ON ORDERS OVER $150  |  NEW ARRIVALS JUST DROPPED",
+              "fontFamily": "Inter",
+              "fontSize": 12,
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "Ek8iS",
+              "name": "closeBtn",
+              "fill": "#888888",
+              "content": "×",
+              "fontFamily": "Inter",
+              "fontSize": 16,
+              "fontWeight": "300"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "RDzhI",
+          "name": "Navbar",
+          "width": "fill_container",
+          "height": 64,
+          "fill": "#FAFAF8",
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E6"
+          },
+          "padding": [
+            0,
+            56
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "ypXp2",
+              "name": "Nav Links",
+              "gap": 32,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "JdDYU",
+                  "name": "nl1",
+                  "fill": "#1A1A1A",
+                  "content": "NEW",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "3Sicw",
+                  "name": "nl2",
+                  "fill": "#1A1A1A",
+                  "content": "WOMEN",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "yqBzk",
+                  "name": "nl3",
+                  "fill": "#1A1A1A",
+                  "content": "MEN",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "1PzMb",
+                  "name": "nl4",
+                  "fill": "#1A1A1A",
+                  "content": "ACCESSORIES",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "letterSpacing": 1.5
+                },
+                {
+                  "type": "text",
+                  "id": "7P0Wt",
+                  "name": "nl5",
+                  "fill": "#8B7355",
+                  "content": "SALE",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "letterSpacing": 1.5
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "EfbZa",
+              "name": "logo",
+              "fill": "#1A1A1A",
+              "content": "ATELIER",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 28,
+              "fontWeight": "300",
+              "letterSpacing": 8
+            },
+            {
+              "type": "frame",
+              "id": "bwaT0",
+              "name": "Nav Icons",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "icon_font",
+                  "id": "mtwPr",
+                  "name": "icon1",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "search",
+                  "iconFontFamily": "lucide",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "jXHbv",
+                  "name": "icon2",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "user",
+                  "iconFontFamily": "lucide",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "icon_font",
+                  "id": "cT4iK",
+                  "name": "icon3",
+                  "width": 20,
+                  "height": 20,
+                  "iconFontName": "heart",
+                  "iconFontFamily": "lucide",
+                  "fill": "#1A1A1A"
+                },
+                {
+                  "type": "frame",
+                  "id": "SYVCN",
+                  "name": "bagWrap",
+                  "width": 28,
+                  "height": 24,
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "ppYJV",
+                      "x": 0,
+                      "y": 2,
+                      "name": "icon4",
+                      "width": 20,
+                      "height": 20,
+                      "iconFontName": "shopping-bag",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1A1A1A"
+                    },
+                    {
+                      "type": "frame",
+                      "id": "bCy7i",
+                      "x": 12,
+                      "y": 0,
+                      "name": "badge",
+                      "width": 16,
+                      "height": 16,
+                      "fill": "#1A1A1A",
+                      "cornerRadius": 8,
+                      "justifyContent": "center",
+                      "alignItems": "center",
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "uKUOJ",
+                          "name": "badgeText",
+                          "fill": "#FFFFFF",
+                          "content": "2",
+                          "fontFamily": "Inter",
+                          "fontSize": 9,
+                          "fontWeight": "500"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "CwXXb",
+          "name": "Page Title Area",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            48,
+            56,
+            64,
+            56
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "rxUB7",
+              "name": "breadcrumb",
+              "gap": 8,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "Qc1DT",
+                  "name": "bc1",
+                  "fill": "#888888",
+                  "content": "Home",
+                  "fontFamily": "Inter",
+                  "fontSize": 13
+                },
+                {
+                  "type": "text",
+                  "id": "lHrqo",
+                  "name": "bc2",
+                  "fill": "#CCCCCC",
+                  "content": "/",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "GWAJF",
+                  "name": "bc3",
+                  "fill": "#888888",
+                  "content": "Women",
+                  "fontFamily": "Inter",
+                  "fontSize": 13
+                },
+                {
+                  "type": "text",
+                  "id": "0OKFt",
+                  "name": "bc4",
+                  "fill": "#CCCCCC",
+                  "content": "/",
+                  "fontFamily": "Inter",
+                  "fontSize": 13,
+                  "fontWeight": "300"
+                },
+                {
+                  "type": "text",
+                  "id": "n6PRa",
+                  "name": "bc5",
+                  "fill": "#1A1A1A",
+                  "content": "All Clothing",
+                  "fontFamily": "Inter",
+                  "fontSize": 13
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "wPA3R",
+              "name": "pageTitle",
+              "fill": "#1A1A1A",
+              "content": "Women's Collection",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 42,
+              "fontWeight": "300",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "84818",
+              "name": "subtitle",
+              "fill": "#6B6B6B",
+              "textGrowth": "fixed-width",
+              "width": 520,
+              "content": "Curated essentials for the modern wardrobe. Timeless pieces designed to elevate your everyday.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 16
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "uhdgG",
+          "name": "Filter Bar",
+          "width": "fill_container",
+          "height": 52,
+          "stroke": {
+            "align": "inside",
+            "thickness": {
+              "bottom": 1
+            },
+            "fill": "#E8E8E6"
+          },
+          "padding": [
+            0,
+            56
+          ],
+          "justifyContent": "space_between",
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "frame",
+              "id": "9pku1",
+              "name": "fbLeft",
+              "gap": 16,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "9MdsH",
+                  "name": "filterBtn",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#D4D4D4"
+                  },
+                  "gap": 8,
+                  "padding": [
+                    8,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "6XSYc",
+                      "name": "filterIcon",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "sliders-horizontal",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1A1A1A"
+                    },
+                    {
+                      "type": "text",
+                      "id": "jbWFq",
+                      "name": "filterLabel",
+                      "fill": "#1A1A1A",
+                      "content": "Filters",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "BBbMd",
+                  "name": "chip1",
+                  "fill": "#F0EDE8",
+                  "cornerRadius": 2,
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "iuNlG",
+                      "name": "chipText1",
+                      "fill": "#1A1A1A",
+                      "content": "Size: M",
+                      "fontFamily": "Inter",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "5FAQg",
+                      "name": "chipClose1",
+                      "fill": "#888888",
+                      "content": "×",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "lAEdN",
+                  "name": "chip2",
+                  "fill": "#F0EDE8",
+                  "cornerRadius": 2,
+                  "gap": 6,
+                  "padding": [
+                    6,
+                    12
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "0y6Uy",
+                      "name": "chipText2",
+                      "fill": "#1A1A1A",
+                      "content": "Color: Black",
+                      "fontFamily": "Inter",
+                      "fontSize": 12
+                    },
+                    {
+                      "type": "text",
+                      "id": "fkud7",
+                      "name": "chipClose2",
+                      "fill": "#888888",
+                      "content": "×",
+                      "fontFamily": "Inter",
+                      "fontSize": 14,
+                      "fontWeight": "normal"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "fBmYL",
+              "name": "fbRight",
+              "gap": 24,
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "HXtXx",
+                  "name": "resCount",
+                  "fill": "#888888",
+                  "content": "48 Results",
+                  "fontFamily": "Inter",
+                  "fontSize": 13
+                },
+                {
+                  "type": "frame",
+                  "id": "Jre1H",
+                  "name": "sortDrop",
+                  "gap": 6,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "Tdb3l",
+                      "name": "sortLabel",
+                      "fill": "#1A1A1A",
+                      "content": "Sort by: Featured",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "9yQOn",
+                      "name": "sortArrow",
+                      "width": 14,
+                      "height": 14,
+                      "iconFontName": "chevron-down",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1A1A1A"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "S1yc9",
+                  "name": "gridBtns",
+                  "gap": 8,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon_font",
+                      "id": "a7xVg",
+                      "name": "grid2",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "columns-2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#CCCCCC"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "278BW",
+                      "name": "grid3",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "columns-3",
+                      "iconFontFamily": "lucide",
+                      "fill": "#CCCCCC"
+                    },
+                    {
+                      "type": "icon_font",
+                      "id": "qNqPG",
+                      "name": "grid4",
+                      "width": 18,
+                      "height": 18,
+                      "iconFontName": "grid-2x2",
+                      "iconFontFamily": "lucide",
+                      "fill": "#1A1A1A"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "k41ar",
+          "name": "Product Grid Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 40,
+          "padding": [
+            40,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "gfgGD",
+              "name": "Product Grid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "O3hi2",
+                  "name": "Col1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "okj0P",
+                      "name": "Product Card 1",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "OMiVv",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "aliahmadin",
+                            "link": "https://unsplash.com/@aliahmadin",
+                            "author": "Ali Ahmadi"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1652473291473-440ca687f82e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU2NzV8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "uqEWx",
+                              "x": 12,
+                              "y": 12,
+                              "name": "badge1",
+                              "fill": "#1A1A1A",
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "LlOZN",
+                                  "name": "badgeT1",
+                                  "fill": "#FFFFFF",
+                                  "content": "NEW",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "LgLYl",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart1",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tXp2q",
+                          "name": "info1",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ljboB",
+                              "name": "brand1",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "IYNzk",
+                              "name": "name1",
+                              "fill": "#1A1A1A",
+                              "content": "Oversized Wool Blend Coat",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "duX9Y",
+                              "name": "dots1",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "ejUSV",
+                                  "name": "dot1a",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "vuRC7",
+                                  "name": "dot1b",
+                                  "fill": "#8B7355",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "zST2S",
+                                  "name": "dot1c",
+                                  "fill": "#C4B5A0",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "x7o2J",
+                              "name": "price1",
+                              "fill": "#1A1A1A",
+                              "content": "$295.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "N31fR",
+                      "name": "Product Card 5",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rUYkA",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "esrakorkmaz",
+                            "link": "https://unsplash.com/@esrakorkmaz",
+                            "author": "Esra Korkmaz"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1703268641972-f5186a9b17c8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU3NjN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "h6paE",
+                              "x": 12,
+                              "y": 12,
+                              "name": "badge5",
+                              "fill": "#1A1A1A",
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "SwHv2",
+                                  "name": "badgeT5",
+                                  "fill": "#FFFFFF",
+                                  "content": "NEW",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "oA0lG",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart5",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "XhJqs",
+                          "name": "info5",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "ZJLyW",
+                              "name": "brand5",
+                              "fill": "#999999",
+                              "content": "ATELIER STUDIO",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "aGMtB",
+                              "name": "name5",
+                              "fill": "#1A1A1A",
+                              "content": "Tailored Blazer",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "A7naM",
+                              "name": "dots5",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "Lr78P",
+                                  "name": "dot5a",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "mGddy",
+                                  "name": "dot5b",
+                                  "fill": "#D4C5B0",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "qoNcp",
+                              "name": "price5",
+                              "fill": "#1A1A1A",
+                              "content": "$385.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kxx4m",
+                      "name": "Product Card 9",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "qtzZJ",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "stadinstudio",
+                            "link": "https://unsplash.com/@stadinstudio",
+                            "author": "Margo Evardson"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1770645295712-2fe02beda50b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4Mjl8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "628xP",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart9",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "yYLho",
+                          "name": "info9",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "2AAxJ",
+                              "name": "brand9",
+                              "fill": "#999999",
+                              "content": "ATELIER STUDIO",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "wEjIY",
+                              "name": "name9",
+                              "fill": "#1A1A1A",
+                              "content": "Cropped Leather Jacket",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "7ClPx",
+                              "name": "dots9",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "Sta9F",
+                                  "name": "dot9a",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "HqYdR",
+                                  "name": "dot9b",
+                                  "fill": "#8B4513",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "vsn1S",
+                              "name": "price9",
+                              "fill": "#1A1A1A",
+                              "content": "$495.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "F9G6t",
+                  "name": "Col2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "bIbXW",
+                      "name": "Product Card 2",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "rbTVZ",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "laurachouette",
+                            "link": "https://unsplash.com/@laurachouette",
+                            "author": "Laura Chouette"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1609137843060-5cb0cd684b76?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU2OTN8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "1GQeA",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart2",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "WIKTQ",
+                          "name": "info2",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "7VgQZ",
+                              "name": "brand2",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "kUFMH",
+                              "name": "name2",
+                              "fill": "#1A1A1A",
+                              "content": "Cashmere V-Neck Sweater",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "pOHhL",
+                              "name": "dots2",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "GTSG1",
+                                  "name": "dot2a",
+                                  "fill": "#E8D5C4",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "pXB5w",
+                                  "name": "dot2b",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "RbrjJ",
+                              "name": "price2",
+                              "fill": "#1A1A1A",
+                              "content": "$185.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "kTnE1",
+                      "name": "Product Card 6",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Z0WwC",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "rapitaihor",
+                            "link": "https://unsplash.com/@rapitaihor",
+                            "author": "Ihor Rapita"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1687275166011-5f5b7af0d568?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU3ODh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "AAUka",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart6",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "TJCoz",
+                          "name": "info6",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "q8QXz",
+                              "name": "brand6",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "r5ZrW",
+                              "name": "name6",
+                              "fill": "#1A1A1A",
+                              "content": "Knit Turtleneck",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "cdQDM",
+                              "name": "dots6",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "sQC8b",
+                                  "name": "dot6a",
+                                  "fill": "#F5F0EB",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "Yu1i9",
+                                  "name": "dot6b",
+                                  "fill": "#8B7355",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "EoAk9",
+                                  "name": "dot6c",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "FWCZd",
+                              "name": "price6",
+                              "fill": "#1A1A1A",
+                              "content": "$155.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "BveFO",
+                      "name": "Product Card 10",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "QseEo",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "shaikhulud",
+                            "link": "https://unsplash.com/@shaikhulud",
+                            "author": "Maxim Tolchinskiy"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1713045424389-77a0c2a611bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4NDB8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "8q2y6",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart10",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "s54uN",
+                          "name": "info10",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "eJogc",
+                              "name": "brand10",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "Gq7Zb",
+                              "name": "name10",
+                              "fill": "#1A1A1A",
+                              "content": "Wool Pencil Skirt",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "dvDGh",
+                              "name": "dots10",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "rAstV",
+                                  "name": "dot10a",
+                                  "fill": "#6B6B6B",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "lBscp",
+                                  "name": "dot10b",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "oW34o",
+                              "name": "price10",
+                              "fill": "#1A1A1A",
+                              "content": "$175.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "whJkv",
+                  "name": "Col3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "krX7q",
+                      "name": "Product Card 3",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "uaLPU",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "m_loginova",
+                            "link": "https://unsplash.com/@m_loginova",
+                            "author": "Maria Loginova"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1678520400853-8dff41ade33d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU3Mzh8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "QT6En",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart3",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "GzFpe",
+                          "name": "info3",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "TNxFL",
+                              "name": "brand3",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "5sfUi",
+                              "name": "name3",
+                              "fill": "#1A1A1A",
+                              "content": "Wide Leg Trousers",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "mfr6P",
+                              "name": "dots3",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "Kkb34",
+                                  "name": "dot3a",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "SjlYY",
+                                  "name": "dot3b",
+                                  "fill": "#F5F0EB",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "0BxtW",
+                                  "name": "dot3c",
+                                  "fill": "#6B6B6B",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "nazTm",
+                              "name": "price3",
+                              "fill": "#1A1A1A",
+                              "content": "$165.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "ZAXNy",
+                      "name": "Product Card 7",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "3hFk6",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "laurachouette",
+                            "link": "https://unsplash.com/@laurachouette",
+                            "author": "Laura Chouette"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1687756520306-ecad3c92fc46?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4MDJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "oDHFV",
+                              "x": 12,
+                              "y": 12,
+                              "name": "badge7",
+                              "fill": "#C4392B",
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "MtNH8",
+                                  "name": "badgeT7",
+                                  "fill": "#FFFFFF",
+                                  "content": "SALE -30%",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "DNzn3",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart7",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "OK3bk",
+                          "name": "info7",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "CfNm0",
+                              "name": "brand7",
+                              "fill": "#999999",
+                              "content": "ATELIER STUDIO",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "LsPVz",
+                              "name": "name7",
+                              "fill": "#1A1A1A",
+                              "content": "Pleated Midi Dress",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "0iIHR",
+                              "name": "dots7",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "bHl3N",
+                                  "name": "dot7a",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "AiPhZ",
+                                  "name": "dot7b",
+                                  "fill": "#8B7355",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "frame",
+                              "id": "8XxJG",
+                              "name": "priceRow7",
+                              "gap": 8,
+                              "alignItems": "center",
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "nCFEk",
+                                  "name": "oldPrice7",
+                                  "fill": "#999999",
+                                  "content": "$275.00",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14
+                                },
+                                {
+                                  "type": "text",
+                                  "id": "IFRpx",
+                                  "name": "newPrice7",
+                                  "fill": "#C4392B",
+                                  "content": "$193.00",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 14,
+                                  "fontWeight": "500"
+                                }
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "4lGm7",
+                      "name": "Product Card 11",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "yig2p",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "estherann",
+                            "link": "https://unsplash.com/@estherann",
+                            "author": "Esther Ann"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1527481790178-35cbe6efa44a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4NTJ8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "YAY3D",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart11",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "8LYUE",
+                          "name": "info11",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "EtBQb",
+                              "name": "brand11",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "he7AO",
+                              "name": "name11",
+                              "fill": "#1A1A1A",
+                              "content": "Relaxed Cotton Tee",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "oniLT",
+                              "name": "dots11",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "kpUgC",
+                                  "name": "dot11a",
+                                  "fill": "#FFFFFF",
+                                  "width": 10,
+                                  "height": 10,
+                                  "stroke": {
+                                    "align": "inside",
+                                    "thickness": 1,
+                                    "fill": "#D4D4D4"
+                                  }
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "f6Hj7",
+                                  "name": "dot11b",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "kmMmb",
+                                  "name": "dot11c",
+                                  "fill": "#C4B5A0",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "doH6I",
+                              "name": "price11",
+                              "fill": "#1A1A1A",
+                              "content": "$85.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "LOLxM",
+                  "name": "Col4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 40,
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "tl66q",
+                      "name": "Product Card 4",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "Myc7h",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "ikshanaproductions",
+                            "link": "https://unsplash.com/@ikshanaproductions",
+                            "author": "iKshana Productions"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1756483510882-55bc1249642d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU3NTB8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "NkFuw",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart4",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "tTMZv",
+                          "name": "info4",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "Kq6Bb",
+                              "name": "brand4",
+                              "fill": "#999999",
+                              "content": "ATELIER STUDIO",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "K4WCQ",
+                              "name": "name4",
+                              "fill": "#1A1A1A",
+                              "content": "Silk Midi Skirt",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "jLJpc",
+                              "name": "dots4",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "AChyC",
+                                  "name": "dot4a",
+                                  "fill": "#D4C5B0",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "2kc6j",
+                                  "name": "dot4b",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "hX8Fx",
+                              "name": "price4",
+                              "fill": "#1A1A1A",
+                              "content": "$225.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "gRzMv",
+                      "name": "Product Card 8",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "gFoea",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "laurachouette",
+                            "link": "https://unsplash.com/@laurachouette",
+                            "author": "Laura Chouette"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1656908614252-28364f07385f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4MTd8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "icon_font",
+                              "id": "iyea1",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart8",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "q2cFW",
+                          "name": "info8",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "rOfHN",
+                              "name": "brand8",
+                              "fill": "#999999",
+                              "content": "ATELIER ESSENTIALS",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "RtNuc",
+                              "name": "name8",
+                              "fill": "#1A1A1A",
+                              "content": "Linen Button-Down Shirt",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "Ege2v",
+                              "name": "dots8",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "yBm2A",
+                                  "name": "dot8a",
+                                  "fill": "#FFFFFF",
+                                  "width": 10,
+                                  "height": 10,
+                                  "stroke": {
+                                    "align": "inside",
+                                    "thickness": 1,
+                                    "fill": "#D4D4D4"
+                                  }
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "2g2SR",
+                                  "name": "dot8b",
+                                  "fill": "#E8D5C4",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "ewMqx",
+                                  "name": "dot8c",
+                                  "fill": "#87CEEB",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "jZFNa",
+                              "name": "price8",
+                              "fill": "#1A1A1A",
+                              "content": "$145.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "type": "frame",
+                      "id": "rbGEq",
+                      "name": "Product Card 12",
+                      "width": "fill_container",
+                      "layout": "vertical",
+                      "children": [
+                        {
+                          "type": "frame",
+                          "id": "MVlmK",
+                          "name": "Image",
+                          "metadata": {
+                            "type": "unsplash",
+                            "username": "karsten116",
+                            "link": "https://unsplash.com/@karsten116",
+                            "author": "Karsten Winegeart"
+                          },
+                          "clip": true,
+                          "width": "fill_container",
+                          "height": 390,
+                          "fill": {
+                            "type": "image",
+                            "enabled": true,
+                            "url": "https://images.unsplash.com/photo-1598886221209-99421ca9452e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4NjV8&ixlib=rb-4.1.0&q=80&w=1080",
+                            "mode": "fill"
+                          },
+                          "layout": "none",
+                          "children": [
+                            {
+                              "type": "frame",
+                              "id": "MAM4M",
+                              "x": 12,
+                              "y": 12,
+                              "name": "badge12",
+                              "fill": "#1A1A1A",
+                              "padding": [
+                                4,
+                                10
+                              ],
+                              "children": [
+                                {
+                                  "type": "text",
+                                  "id": "uHyyB",
+                                  "name": "badgeT12",
+                                  "fill": "#FFFFFF",
+                                  "content": "NEW",
+                                  "fontFamily": "Inter",
+                                  "fontSize": 10,
+                                  "fontWeight": "500",
+                                  "letterSpacing": 1
+                                }
+                              ]
+                            },
+                            {
+                              "type": "icon_font",
+                              "id": "lFS3W",
+                              "x": 270,
+                              "y": 12,
+                              "name": "heart12",
+                              "width": 18,
+                              "height": 18,
+                              "iconFontName": "heart",
+                              "iconFontFamily": "lucide",
+                              "fill": "#FFFFFF"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "frame",
+                          "id": "4FMMK",
+                          "name": "info12",
+                          "width": "fill_container",
+                          "layout": "vertical",
+                          "gap": 6,
+                          "padding": [
+                            14,
+                            0,
+                            0,
+                            0
+                          ],
+                          "children": [
+                            {
+                              "type": "text",
+                              "id": "O20Gr",
+                              "name": "brand12",
+                              "fill": "#999999",
+                              "content": "ATELIER DENIM",
+                              "fontFamily": "Inter",
+                              "fontSize": 10,
+                              "letterSpacing": 2
+                            },
+                            {
+                              "type": "text",
+                              "id": "KrrD1",
+                              "name": "name12",
+                              "fill": "#1A1A1A",
+                              "content": "High-Waist Denim",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            },
+                            {
+                              "type": "frame",
+                              "id": "4ysnT",
+                              "name": "dots12",
+                              "gap": 6,
+                              "padding": [
+                                4,
+                                0
+                              ],
+                              "children": [
+                                {
+                                  "type": "ellipse",
+                                  "id": "BddIi",
+                                  "name": "dot12a",
+                                  "fill": "#4A6FA5",
+                                  "width": 10,
+                                  "height": 10
+                                },
+                                {
+                                  "type": "ellipse",
+                                  "id": "HeKP1",
+                                  "name": "dot12b",
+                                  "fill": "#1A1A1A",
+                                  "width": 10,
+                                  "height": 10
+                                }
+                              ]
+                            },
+                            {
+                              "type": "text",
+                              "id": "TcoGV",
+                              "name": "price12",
+                              "fill": "#1A1A1A",
+                              "content": "$195.00",
+                              "fontFamily": "Inter",
+                              "fontSize": 14,
+                              "fontWeight": "500"
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "RYuly",
+              "name": "Load More Section",
+              "width": "fill_container",
+              "layout": "vertical",
+              "gap": 12,
+              "padding": [
+                24,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "MFQfn",
+                  "name": "loadBtn",
+                  "width": 200,
+                  "height": 48,
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#1A1A1A"
+                  },
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "uM7lW",
+                      "name": "loadBtnText",
+                      "fill": "#1A1A1A",
+                      "content": "Load More",
+                      "fontFamily": "Inter",
+                      "fontSize": 13,
+                      "fontWeight": "500",
+                      "letterSpacing": 1
+                    }
+                  ]
+                },
+                {
+                  "type": "text",
+                  "id": "dhBh5",
+                  "name": "showCount",
+                  "fill": "#888888",
+                  "content": "Showing 12 of 48 products",
+                  "fontFamily": "Inter",
+                  "fontSize": 13
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "b7dWv",
+          "name": "Editorial Section",
+          "width": "fill_container",
+          "layout": "vertical",
+          "gap": 32,
+          "padding": [
+            64,
+            56
+          ],
+          "children": [
+            {
+              "type": "text",
+              "id": "KHWky",
+              "name": "editTitle",
+              "fill": "#1A1A1A",
+              "content": "Editor's Picks",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 32,
+              "fontWeight": "300",
+              "letterSpacing": 1
+            },
+            {
+              "type": "frame",
+              "id": "99vqO",
+              "name": "editGrid",
+              "width": "fill_container",
+              "gap": 24,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qTswm",
+                  "name": "Editorial Card 1",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "nickmonica",
+                    "link": "https://unsplash.com/@nickmonica",
+                    "author": "Nick Monica"
+                  },
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 500,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1597244159194-e3d474ab91b5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4OTd8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "2R8Ug",
+                      "x": 0,
+                      "y": 0,
+                      "name": "editOverlay1",
+                      "width": 660,
+                      "height": 500,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 0,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#00000000",
+                            "position": 0
+                          },
+                          {
+                            "color": "#00000099",
+                            "position": 1
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "CQ0Ov",
+                      "x": 40,
+                      "y": 400,
+                      "name": "editText1",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "PvwoF",
+                          "name": "editLabel1",
+                          "fill": "#FFFFFF",
+                          "content": "The Winter Edit",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": "300"
+                        },
+                        {
+                          "type": "text",
+                          "id": "DhlO3",
+                          "name": "editLink1",
+                          "fill": "#FFFFFF",
+                          "content": "SHOP NOW →",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "VEyOo",
+                  "name": "Editorial Card 2",
+                  "metadata": {
+                    "type": "unsplash",
+                    "username": "madness_leahcim_",
+                    "link": "https://unsplash.com/@madness_leahcim_",
+                    "author": "Michael Kyule"
+                  },
+                  "clip": true,
+                  "width": "fill_container",
+                  "height": 500,
+                  "fill": {
+                    "type": "image",
+                    "enabled": true,
+                    "url": "https://images.unsplash.com/photo-1764998112626-23f005c580d7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4NDM0ODN8MHwxfHJhbmRvbXx8fHx8fHx8fDE3NzE5MjU4OTh8&ixlib=rb-4.1.0&q=80&w=1080",
+                    "mode": "fill"
+                  },
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "frame",
+                      "id": "C7Bnj",
+                      "x": 0,
+                      "y": 0,
+                      "name": "editOverlay2",
+                      "width": 660,
+                      "height": 500,
+                      "fill": {
+                        "type": "gradient",
+                        "gradientType": "linear",
+                        "enabled": true,
+                        "rotation": 0,
+                        "size": {
+                          "height": 1
+                        },
+                        "colors": [
+                          {
+                            "color": "#00000000",
+                            "position": 0
+                          },
+                          {
+                            "color": "#00000099",
+                            "position": 1
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "type": "frame",
+                      "id": "1NJW7",
+                      "x": 40,
+                      "y": 400,
+                      "name": "editText2",
+                      "layout": "vertical",
+                      "gap": 12,
+                      "children": [
+                        {
+                          "type": "text",
+                          "id": "Lckfr",
+                          "name": "editLabel2",
+                          "fill": "#FFFFFF",
+                          "content": "Evening Collection",
+                          "fontFamily": "Cormorant Garamond",
+                          "fontSize": 24,
+                          "fontWeight": "300"
+                        },
+                        {
+                          "type": "text",
+                          "id": "8irtn",
+                          "name": "editLink2",
+                          "fill": "#FFFFFF",
+                          "content": "SHOP NOW →",
+                          "fontFamily": "Inter",
+                          "fontSize": 13,
+                          "fontWeight": "500",
+                          "letterSpacing": 2
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "BAx33",
+          "name": "Newsletter Section",
+          "width": "fill_container",
+          "fill": "#F5F0EB",
+          "layout": "vertical",
+          "gap": 16,
+          "padding": [
+            80,
+            56
+          ],
+          "alignItems": "center",
+          "children": [
+            {
+              "type": "text",
+              "id": "60Rkt",
+              "name": "nlTitle",
+              "fill": "#1A1A1A",
+              "content": "Join the ATELIER World",
+              "fontFamily": "Cormorant Garamond",
+              "fontSize": 28,
+              "fontWeight": "300",
+              "letterSpacing": 1
+            },
+            {
+              "type": "text",
+              "id": "jOk6m",
+              "name": "nlSub",
+              "fill": "#6B6B6B",
+              "textGrowth": "fixed-width",
+              "width": 480,
+              "content": "Subscribe for exclusive access to new collections, styling tips, and members-only offers.",
+              "lineHeight": 1.6,
+              "textAlign": "center",
+              "fontFamily": "Inter",
+              "fontSize": 14
+            },
+            {
+              "type": "frame",
+              "id": "vAdXS",
+              "name": "nlForm",
+              "padding": [
+                8,
+                0,
+                0,
+                0
+              ],
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "qW2ca",
+                  "name": "nlInput",
+                  "width": 320,
+                  "height": 48,
+                  "fill": "#FFFFFF",
+                  "stroke": {
+                    "align": "inside",
+                    "thickness": 1,
+                    "fill": "#D4D4D4"
+                  },
+                  "padding": [
+                    0,
+                    16
+                  ],
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "CyMem",
+                      "name": "nlPlaceholder",
+                      "fill": "#999999",
+                      "content": "Enter your email address",
+                      "fontFamily": "Inter",
+                      "fontSize": 14
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "vvPFJ",
+                  "name": "nlBtn",
+                  "width": 140,
+                  "height": 48,
+                  "fill": "#1A1A1A",
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "qsmyX",
+                      "name": "nlBtnText",
+                      "fill": "#FFFFFF",
+                      "content": "SUBSCRIBE",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "ezfzv",
+              "name": "nlDisclaimer",
+              "fill": "#999999",
+              "content": "By subscribing, you agree to our Privacy Policy.",
+              "fontFamily": "Inter",
+              "fontSize": 12
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "ceXQ6",
+          "name": "Footer",
+          "width": "fill_container",
+          "fill": "#1A1A1A",
+          "layout": "vertical",
+          "gap": 48,
+          "padding": [
+            64,
+            56,
+            32,
+            56
+          ],
+          "children": [
+            {
+              "type": "frame",
+              "id": "ovqh8",
+              "name": "footCols",
+              "width": "fill_container",
+              "gap": 32,
+              "children": [
+                {
+                  "type": "frame",
+                  "id": "jBvY0",
+                  "name": "fcol1",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 16,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "yxBJF",
+                      "name": "fLogo",
+                      "fill": "#FFFFFF",
+                      "content": "ATELIER",
+                      "fontFamily": "Cormorant Garamond",
+                      "fontSize": 22,
+                      "fontWeight": "300",
+                      "letterSpacing": 6
+                    },
+                    {
+                      "type": "text",
+                      "id": "lqhz4",
+                      "name": "fDesc",
+                      "fill": "#888888",
+                      "textGrowth": "fixed-width",
+                      "width": 260,
+                      "content": "Modern essentials for the discerning individual. Crafted with intention, designed to last.",
+                      "lineHeight": 1.6,
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "frame",
+                      "id": "zsCim",
+                      "name": "fSocial",
+                      "gap": 16,
+                      "padding": [
+                        8,
+                        0,
+                        0,
+                        0
+                      ],
+                      "children": [
+                        {
+                          "type": "icon_font",
+                          "id": "6IYLt",
+                          "name": "fs1",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "instagram",
+                          "iconFontFamily": "lucide",
+                          "fill": "#888888"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "ERPRe",
+                          "name": "fs2",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "twitter",
+                          "iconFontFamily": "lucide",
+                          "fill": "#888888"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "nNEUX",
+                          "name": "fs3",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "bookmark",
+                          "iconFontFamily": "lucide",
+                          "fill": "#888888"
+                        },
+                        {
+                          "type": "icon_font",
+                          "id": "QTbza",
+                          "name": "fs4",
+                          "width": 18,
+                          "height": 18,
+                          "iconFontName": "music",
+                          "iconFontFamily": "lucide",
+                          "fill": "#888888"
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "KTEQE",
+                  "name": "fcol2",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "vYAPX",
+                      "name": "fc2title",
+                      "fill": "#FFFFFF",
+                      "content": "SHOP",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "47vTY",
+                      "name": "fc2l1",
+                      "fill": "#888888",
+                      "content": "New Arrivals",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "XVZgH",
+                      "name": "fc2l2",
+                      "fill": "#888888",
+                      "content": "Women",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "blpIf",
+                      "name": "fc2l3",
+                      "fill": "#888888",
+                      "content": "Men",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "g8LAi",
+                      "name": "fc2l4",
+                      "fill": "#888888",
+                      "content": "Accessories",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "uNf8O",
+                      "name": "fc2l5",
+                      "fill": "#888888",
+                      "content": "Sale",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "Wgdx6",
+                  "name": "fcol3",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "WfX1b",
+                      "name": "fc3title",
+                      "fill": "#FFFFFF",
+                      "content": "HELP",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "3p7sZ",
+                      "name": "fc3l1",
+                      "fill": "#888888",
+                      "content": "Contact Us",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "cuurr",
+                      "name": "fc3l2",
+                      "fill": "#888888",
+                      "content": "Shipping & Returns",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "RHCoq",
+                      "name": "fc3l3",
+                      "fill": "#888888",
+                      "content": "Size Guide",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "4Vb7k",
+                      "name": "fc3l4",
+                      "fill": "#888888",
+                      "content": "FAQ",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "JUemR",
+                      "name": "fc3l5",
+                      "fill": "#888888",
+                      "content": "Track Order",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "JNVdb",
+                  "name": "fcol4",
+                  "width": "fill_container",
+                  "layout": "vertical",
+                  "gap": 14,
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "A8zmz",
+                      "name": "fc4title",
+                      "fill": "#FFFFFF",
+                      "content": "ABOUT",
+                      "fontFamily": "Inter",
+                      "fontSize": 12,
+                      "fontWeight": "500",
+                      "letterSpacing": 2
+                    },
+                    {
+                      "type": "text",
+                      "id": "vfT0N",
+                      "name": "fc4l1",
+                      "fill": "#888888",
+                      "content": "Our Story",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "r7x5L",
+                      "name": "fc4l2",
+                      "fill": "#888888",
+                      "content": "Sustainability",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "Uuhb4",
+                      "name": "fc4l3",
+                      "fill": "#888888",
+                      "content": "Careers",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "Tcrk5",
+                      "name": "fc4l4",
+                      "fill": "#888888",
+                      "content": "Press",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    },
+                    {
+                      "type": "text",
+                      "id": "m8n2e",
+                      "name": "fc4l5",
+                      "fill": "#888888",
+                      "content": "Stores",
+                      "fontFamily": "Inter",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "iSmkg",
+              "name": "footBottom",
+              "width": "fill_container",
+              "stroke": {
+                "align": "inside",
+                "thickness": {
+                  "top": 1
+                },
+                "fill": "#333333"
+              },
+              "padding": [
+                24,
+                0,
+                0,
+                0
+              ],
+              "justifyContent": "space_between",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "GLsuP",
+                  "name": "copyright",
+                  "fill": "#666666",
+                  "content": "© 2026 ATELIER. All rights reserved.",
+                  "fontFamily": "Inter",
+                  "fontSize": 12
+                },
+                {
+                  "type": "frame",
+                  "id": "HP4MY",
+                  "name": "payIcons",
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "EjiYJ",
+                      "name": "pay1",
+                      "fill": "#666666",
+                      "content": "Visa",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "G4ahE",
+                      "name": "pay2",
+                      "fill": "#666666",
+                      "content": "Mastercard",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "wx9xj",
+                      "name": "pay3",
+                      "fill": "#666666",
+                      "content": "Amex",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    },
+                    {
+                      "type": "text",
+                      "id": "fDq9B",
+                      "name": "pay4",
+                      "fill": "#666666",
+                      "content": "PayPal",
+                      "fontFamily": "Inter",
+                      "fontSize": 11,
+                      "fontWeight": "500"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
